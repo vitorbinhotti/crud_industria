@@ -1,42 +1,28 @@
-## Enunciado atividade
+# CRUD Indústria
 
-Cenário Único
-A Farmácia Vila Boa precisa controlar seus materiais/insumos (ex.: Dipirona, Seringa 5 ml).
-Você deve criar, sozinho, um CRUD em PHP (XAMPP) com um banco simples no MySQL.
+Este projeto é um sistema CRUD (Create, Read, Update, Delete) desenvolvido em PHP para gerenciar informações de indústrias.
 
-Requisitos (mínimos)
-Tecnologias: PHP 7+ no XAMPP (Apache+MySQL), PDO + prepared statements e msqli + 
+## Funcionalidades
 
-prepared statements  .
-Funcionalidades: Criar, Listar (com busca por nome), Editar, Excluir.
-Validações: nome, unidade, estoque_atual ≥ 0, preço ≥ 0; mensagens claras.
-UX: formulário simples; feedback de sucesso/erro.
-Segurança básica: prepared statements, htmlspecialchars na saída.
-Documentação: Documente o banco com o D. de Entidade Relacionamento e monte o D. Caso de Uso.
-Entrega (individual)
-Repositório do Projeto com todos os arquivos + README. [cópias serão desconsideradas]
+- Cadastro de indústrias
+- Listagem de indústrias cadastradas
+- Edição de dados das indústrias
+- Exclusão de registros
 
-## Como executar o projeto
+## Tecnologias Utilizadas
 
-1. **Clone o repositório**  
-    Faça o download dos arquivos do projeto para sua máquina.
+- PHP
+- MySQL
+- XAMPP (Apache + MySQL)
+- HTML/CSS
 
-2. **Configure o ambiente**  
-    - Instale o [XAMPP](https://www.apachefriends.org/).
+## Como Executar
 
-3. **Acesse o sistema**  
-    - Coloque a pasta do projeto em `htdocs`.
-    - No navegador, acesse: `http://localhost/vitor-atividades-php/crud_farmacia/`
-
-
-## Validações
-
-- Nome e unidade obrigatórios.
-- Estoque atual e preço não podem ser negativos.
-- Mensagens claras de sucesso ou erro em todas as operações.
-
-## Segurança
-
-- Uso de prepared statements (PDO ou MySQLi) para evitar SQL Injection.
-- Saída de dados tratada com `htmlspecialchars`.
-
+1. Clone o repositório:
+    ```bash
+    git clone https://github.com/seu-usuario/crud_industria.git
+    ```
+2. Coloque a pasta do projeto em `htdocs` do XAMPP.
+3. Importe o banco de dados (`database.sql`) no phpMyAdmin.
+4. Inicie o Apache e o MySQL pelo XAMPP.
+5. Acesse `http://localhost/crud_industria` no navegador.
