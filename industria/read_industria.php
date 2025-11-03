@@ -20,11 +20,6 @@ $result = $conn->query($sql);
     <h1>Lista de Tarefas</h1>
     <br><br>
     <div class="filtro-form">
-        <form method="get">
-            🔎<input type="text" name="descricao" value="<?= htmlspecialchars($descricao) ?>" placeholder="Filtrar por descrição">
-            <button type="submit">Filtrar</button>
-            <a href="read_remedio.php">Limpar</a>
-        </form>
     </div>
     <table border="1" style="margin:auto;">
         <tr>
